@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Equipment gallery at Iron Lady Women's Gym Centre & Beauty Parlour, Cuddalore. 14 years in business. Cardio, strength & beauty parlour. Book a free trial today.">
+<title>Equipment Gallery – Iron Lady Women's Gym Centre & Beauty Parlour | Best Women's Gym Centre in Cuddalore, Cuddalore</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --hot: #FF2D6B;
+    --electric: #FF6B00;
+    --lime: #C8FF00;
+    --deep: #0A0A0A;
+    --surface: #111111;
+    --card: #1A1A1A;
+    --card2: #161616;
+    --muted: #666;
+    --muted2: #888;
+    --white: #ffffff;
+    --glass: rgba(255,255,255,0.04);
+    --glass-border: rgba(255,255,255,0.08);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--deep);
+    color: var(--white);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  /* ─── NOISE TEXTURE OVERLAY ─── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    background-size: 150px 150px;
+    opacity: 0.4;
+  }
+
+  /* ─── AMBIENT GLOW ─── */
+  .ambient-top {
+    position: fixed; top: -200px; left: 50%; transform: translateX(-50%);
+    width: 800px; height: 400px;
+    background: radial-gradient(ellipse, rgba(255,45,107,0.12) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+  .ambient-bot {
+    position: fixed; bottom: -100px; right: -100px;
+    width: 500px; height: 300px;
+    background: radial-gradient(ellipse, rgba(255,107,0,0.08) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+
+  /* ─── HEADER ─── */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 2.5rem;
+    background: rgba(10,10,10,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,45,107,0.12);
+  }
+
+  .back-btn {
+    display: flex; align-items: center; gap: 0.5rem;
+    background: var(--glass); border: 1px solid var(--glass-border);
+    color: var(--muted2); text-decoration: none;
+    padding: 0.55rem 1.1rem; border-radius: 8px;
+    font-size: 0.82rem; letter-spacing: 0.5px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .back-btn:hover { border-color: rgba(255,45,107,0.4); color: var(--white); }
+
+  .header-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.6rem; letter-spacing: 3px;
+    background: linear-gradient(90deg, var(--hot), var(--electric));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+
+  .header-badge {
+    background: rgba(255,45,107,0.1); border: 1px solid rgba(255,45,107,0.25);
+    color: var(--hot); padding: 0.4rem 0.9rem; border-radius: 6px;
+    font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; font-weight: 700;
+  }
+
+  /* ─── HERO STRIP ─── */
+  .gallery-hero {
+    position: relative; z-index: 1;
+    padding: 4rem 2.5rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  .gallery-hero-tag {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    border: 1px solid rgba(255,45,107,0.3); color: var(--hot);
+    padding: 0.35rem 1rem; border-radius: 100px;
+    font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 600; margin-bottom: 1.5rem;
+  }
+  .gallery-hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3.5rem, 10vw, 7rem);
+    letter-spacing: 4px; line-height: 0.95;
+    margin-bottom: 1rem;
+  }
+  .gallery-hero h1 span {
+    background: linear-gradient(90deg, var(--hot), var(--electric));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .gallery-hero p {
+    color: var(--muted2); font-size: 1rem; max-width: 500px;
+    margin: 0 auto 2rem; line-height: 1.7;
+  }
+
+  /* ─── FILTER TABS ─── */
+  .filter-bar {
+    display: flex; gap: 0.5rem; justify-content: center;
+    flex-wrap: wrap; padding: 0 2.5rem 2.5rem;
+    position: relative; z-index: 1;
+  }
+  .filter-btn {
+    background: var(--glass); border: 1px solid var(--glass-border);
+    color: var(--muted2); padding: 0.5rem 1.2rem; border-radius: 100px;
+    font-size: 0.78rem; letter-spacing: 1px; text-transform: uppercase; font-weight: 600;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .filter-btn:hover { border-color: rgba(255,45,107,0.3); color: var(--white); }
+  .filter-btn.active {
+    background: linear-gradient(135deg, var(--hot), var(--electric));
+    border-color: transparent; color: white;
+    box-shadow: 0 4px 20px rgba(255,45,107,0.3);
+  }
+
+  /* ─── STATS ROW ─── */
+  .stats-strip {
+    position: relative; z-index: 1;
+    display: flex; gap: 0; justify-content: center;
+    max-width: 700px; margin: 0 auto 3rem;
+    background: var(--card2); border: 1px solid var(--glass-border);
+    border-radius: 14px; overflow: hidden;
+  }
+  .stat-item {
+    flex: 1; padding: 1rem;
+    text-align: center; position: relative;
+  }
+  .stat-item + .stat-item::before {
+    content: ''; position: absolute; left: 0; top: 20%; height: 60%;
+    width: 1px; background: var(--glass-border);
+  }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2rem; line-height: 1;
+    background: linear-gradient(90deg, var(--hot), var(--electric));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .stat-lbl { font-size: 0.68rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-top: 0.2rem; }
+
+  /* ─── MASONRY GRID ─── */
+  .gallery-main {
+    position: relative; z-index: 1;
+    padding: 0 2rem 5rem;
+    max-width: 1200px; margin: 0 auto;
+  }
+
+  .masonry {
+    columns: 3; column-gap: 1rem;
+  }
+  @media(max-width: 900px) { .masonry { columns: 2; } }
+  @media(max-width: 560px) { .masonry { columns: 1; } }
+
+  /* ─── MEDIA CARD ─── */
+  .media-card {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+    background: var(--card); border: 1px solid var(--glass-border);
+    border-radius: 18px; overflow: hidden;
+    position: relative; cursor: pointer;
+    transition: transform 0.3s cubic-bezier(0.25,0.46,0.45,0.94),
+                border-color 0.3s, box-shadow 0.3s;
+  }
+  .media-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    border-color: rgba(255,45,107,0.35);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,45,107,0.1);
+  }
+
+  .media-card img,
+  .media-card video {
+    width: 100%; display: block;
+    object-fit: cover; transition: transform 0.4s;
+  }
+  .media-card:hover img,
+  .media-card:hover video { transform: scale(1.04); }
+
+  /* Tall / short variants */
+  .media-card.tall img,
+  .media-card.tall video { height: 340px; }
+  .media-card.mid img,
+  .media-card.mid video { height: 240px; }
+  .media-card.short img,
+  .media-card.short video { height: 180px; }
+
+  /* Video badge */
+  .vid-badge {
+    position: absolute; top: 12px; right: 12px;
+    background: rgba(255,45,107,0.9); color: white;
+    border-radius: 6px; padding: 0.25rem 0.55rem;
+    font-size: 0.65rem; letter-spacing: 1px; text-transform: uppercase; font-weight: 700;
+    display: flex; align-items: center; gap: 4px; backdrop-filter: blur(4px);
+  }
+  .vid-badge i { font-size: 0.6rem; }
+
+  /* Category badge */
+  .cat-badge {
+    position: absolute; top: 12px; left: 12px;
+    background: rgba(10,10,10,0.75); border: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.85);
+    border-radius: 100px; padding: 0.2rem 0.7rem;
+    font-size: 0.65rem; letter-spacing: 1.5px; text-transform: uppercase;
+    backdrop-filter: blur(6px);
+  }
+
+  /* Caption hover reveal */
+  .card-caption {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.7) 60%, transparent 100%);
+    padding: 2rem 1rem 1rem;
+    transform: translateY(60%); transition: transform 0.3s cubic-bezier(0.25,0.46,0.45,0.94);
+  }
+  .media-card:hover .card-caption { transform: translateY(0); }
+  .card-caption h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .card-caption p { font-size: 0.78rem; color: rgba(255,255,255,0.55); line-height: 1.5; }
+  .card-caption .expand-icon {
+    position: absolute; top: 0.75rem; right: 0.85rem;
+    color: var(--hot); font-size: 0.7rem;
+  }
+
+  /* Feature accent line */
+  .media-card.featured::after {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--hot), var(--electric));
+  }
+
+  /* ─── LIGHTBOX ─── */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(5,5,5,0.97);
+    backdrop-filter: blur(20px);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.25s;
+  }
+  .lightbox.open { opacity: 1; pointer-events: all; }
+  .lightbox-inner {
+    position: relative; max-width: 90vw; max-height: 90vh;
+    display: flex; flex-direction: column; align-items: center; gap: 1rem;
+  }
+  .lightbox-media {
+    max-width: 85vw; max-height: 75vh;
+    border-radius: 16px; border: 1px solid rgba(255,45,107,0.2);
+    object-fit: contain;
+  }
+  .lightbox-info {
+    text-align: center; max-width: 500px;
+  }
+  .lightbox-info h2 { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 2px; }
+  .lightbox-info p { color: var(--muted2); font-size: 0.85rem; margin-top: 0.25rem; }
+  .lightbox-close {
+    position: fixed; top: 1.5rem; right: 1.5rem;
+    background: rgba(255,45,107,0.15); border: 1px solid rgba(255,45,107,0.3);
+    color: var(--hot); border-radius: 50%;
+    width: 42px; height: 42px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; transition: background 0.2s;
+  }
+  .lightbox-close:hover { background: rgba(255,45,107,0.3); }
+  .lightbox-nav {
+    position: fixed; top: 50%; transform: translateY(-50%);
+    background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border);
+    color: rgba(255,255,255,0.7); border-radius: 50%;
+    width: 46px; height: 46px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; transition: all 0.2s;
+  }
+  .lightbox-nav:hover { background: rgba(255,45,107,0.15); border-color: rgba(255,45,107,0.3); color: white; }
+  .lightbox-nav.prev { left: 1.5rem; }
+  .lightbox-nav.next { right: 1.5rem; }
+
+  /* ─── SECTION DIVIDER ─── */
+  .section-divider {
+    position: relative; z-index: 1;
+    display: flex; align-items: center; gap: 1rem;
+    padding: 1rem 2rem 1.5rem;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .section-divider h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem; letter-spacing: 3px;
+    white-space: nowrap; color: var(--muted2);
+  }
+  .section-divider h2 span { color: var(--hot); }
+  .divider-line {
+    flex: 1; height: 1px;
+    background: linear-gradient(90deg, rgba(255,45,107,0.3), transparent);
+  }
+
+  /* ─── CTA BOTTOM ─── */
+  .bottom-cta {
+    position: relative; z-index: 1;
+    margin: 0 2rem 4rem;
+    background: linear-gradient(135deg, rgba(255,45,107,0.1), rgba(255,107,0,0.06));
+    border: 1px solid rgba(255,45,107,0.2);
+    border-radius: 20px; padding: 3rem 2rem;
+    text-align: center; overflow: hidden;
+  }
+  .bottom-cta::before {
+    content: 'IRON LADY';
+    position: absolute; bottom: -20px; right: 20px;
+    font-family: 'Bebas Neue', sans-serif; font-size: 10rem;
+    color: rgba(255,45,107,0.04); letter-spacing: 10px; pointer-events: none;
+  }
+  .bottom-cta h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: 2px; margin-bottom: 0.75rem;
+  }
+  .bottom-cta p { color: var(--muted2); margin-bottom: 1.5rem; }
+  .cta-wa {
+    display: inline-flex; align-items: center; gap: 0.7rem;
+    background: #25D366; color: white;
+    padding: 0.95rem 2.2rem; border-radius: 10px;
+    text-decoration: none; font-weight: 700; font-size: 0.95rem;
+    box-shadow: 0 6px 30px rgba(37,211,102,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .cta-wa:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(37,211,102,0.45); }
+
+  /* ─── FLOATING WHATSAPP ─── */
+  .float-wa {
+    position: fixed; right: 18px; bottom: 18px; z-index: 120;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    background: #25D366; color: white; text-decoration: none;
+    padding: 0.85rem 1.1rem; border-radius: 999px;
+    box-shadow: 0 10px 35px rgba(37,211,102,0.35);
+    font-weight: 800; font-size: 0.9rem;
+  }
+
+  /* ─── SCROLL REVEAL ─── */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.5s, transform 0.5s; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ─── RESPONSIVE ─── */
+  @media(max-width: 600px) {
+    header { padding: 0.9rem 1.2rem; }
+    .gallery-hero { padding: 2.5rem 1.5rem 1.5rem; }
+    .gallery-main { padding: 0 1rem 3rem; }
+    .section-divider { padding: 1rem 1rem 1rem; }
+    .bottom-cta { margin: 0 1rem 3rem; padding: 2rem 1.2rem; }
+    .lightbox-nav { display: none; }
+  }
+
+
+/* --- Professional polish additions --- */
+:root{
+  --fg: var(--white);
+  --fg2: rgba(255,255,255,0.72);
+  --fg3: rgba(255,255,255,0.42);
+  --border-col: rgba(255,255,255,0.08);
+  --nav-bg: rgba(10,10,10,0.90);
+}
+body{
+  background:
+    radial-gradient(circle at top center, rgba(255,45,107,0.10), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255,107,0,0.08), transparent 24%),
+    var(--deep);
+  color: var(--fg);
+}
+header{
+  gap:1rem;
+  box-shadow:0 16px 40px rgba(0,0,0,0.24);
+}
+.header-brand{
+  display:flex;
+  flex-direction:column;
+  gap:0.18rem;
+}
+.header-subtitle{
+  font-size:0.72rem;
+  letter-spacing:1.6px;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.46);
+}
+.header-actions{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:0.7rem;
+  flex-wrap:wrap;
+}
+.header-badge,
+.review-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:0.45rem;
+  padding:0.52rem 0.88rem;
+  border-radius:999px;
+  font-size:0.72rem;
+  font-weight:700;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  text-decoration:none;
+  border:1px solid var(--border-col);
+}
+.review-badge{
+  color:#FFB649;
+  background:rgba(255,182,73,0.08);
+  border-color:rgba(255,182,73,0.30);
+}
+.gallery-hero p,
+.bottom-cta p,
+.lightbox-info p{color:var(--fg2);}
+.gallery-hero{
+  padding-top:4.8rem;
+}
+.stats-strip,
+.media-card,
+.bottom-cta{
+  box-shadow:0 18px 44px rgba(0,0,0,0.16);
+}
+.filter-bar{
+  margin-top:0.35rem;
+}
+.media-card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
+}
+.media-card:hover{
+  box-shadow:0 22px 60px rgba(0,0,0,0.28);
+}
+.site-footer{
+  position:relative;
+  z-index:1;
+  margin:0 2rem 3rem;
+  padding:1.7rem 1.6rem;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,0.08);
+  background:rgba(255,255,255,0.03);
+  text-align:center;
+}
+.site-footer p{
+  color:var(--fg2);
+  font-size:0.84rem;
+  line-height:1.7;
+}
+.site-footer .footer-logo{
+  margin-bottom:0.4rem;
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.4rem;
+  letter-spacing:3px;
+}
+.cta-secondary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:0.65rem;
+  padding:0.95rem 1.8rem;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.18);
+  color:var(--white);
+  text-decoration:none;
+  font-weight:700;
+  font-size:0.95rem;
+  letter-spacing:0.45px;
+  background:rgba(255,255,255,0.06);
+  transition:transform 0.2s,border-color 0.2s,background 0.2s;
+}
+.cta-secondary:hover{
+  transform:translateY(-2px);
+  border-color:rgba(255,45,107,0.38);
+  background:rgba(255,45,107,0.08);
+}
+@media(max-width:900px){
+  header{
+    padding:1rem 1.2rem;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .header-actions{
+    width:100%;
+    justify-content:flex-start;
+  }
+}
+@media(max-width:600px){
+  .site-footer{
+    margin:0 1rem 2.5rem;
+    padding:1.4rem 1rem;
+  }
+  .bottom-cta a{width:100%;}
+}
+</style>
+
+<style id="mobile-header-fix">
+  nav > *, header > *, .nav-actions > *, .header-actions > * { min-width: 0; }
+  .nav-logo, .header-brand { min-width: 0; }
+  .nav-logo, .header-logo { white-space: normal; }
+  #themeWrap, #themeCycleBtn { max-width: 100%; }
+  .mobile-pop-btn {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.05);
+    color: var(--fg, var(--white));
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    transition: transform 0.2s, border-color 0.2s, background 0.2s;
+  }
+  .mobile-pop-btn:hover {
+    transform: translateY(-1px);
+    border-color: rgba(255,45,107,0.35);
+    background: rgba(255,45,107,0.08);
+  }
+  @media (max-width: 900px) {
+    nav, header {
+      gap: 0.8rem;
+      align-items: center;
+      position: relative;
+    }
+    .nav-logo, .header-logo {
+      font-size: clamp(1.2rem, 7vw, 1.5rem);
+      letter-spacing: 2px;
+      line-height: 0.95;
+    }
+    .mobile-pop-btn {
+      display: inline-flex;
+      margin-left: auto;
+      flex: 0 0 auto;
+    }
+    .nav-actions, .header-actions {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.65rem;
+      width: min(320px, calc(100vw - 2rem));
+      padding: 0.9rem;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: color-mix(in srgb, var(--card, #181818) 88%, transparent);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.22);
+      opacity: 0;
+      transform: translateY(-8px) scale(0.98);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 30;
+    }
+    nav.mobile-menu-open .nav-actions,
+    header.mobile-menu-open .header-actions {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    .nav-actions > *, .header-actions > * {
+      width: 100%;
+      justify-content: flex-start;
+    }
+    #themeWrap { width: 100%; }
+    #themeCycleBtn {
+      width: 100%;
+      min-width: 0;
+      height: auto;
+      justify-content: flex-start;
+      padding: 0.72rem 0.95rem !important;
+      border-radius: 12px;
+      gap: 0.55rem !important;
+      box-shadow: none;
+    }
+    #themeCycleBtn span { display: inline; }
+    #themePanel {
+      right: 0 !important;
+      top: calc(100% + 8px) !important;
+      min-width: 230px !important;
+      max-width: min(260px, calc(100vw - 3rem));
+    }
+  }
+  @media (max-width: 600px) {
+    nav, header { padding: 0.9rem 1rem; }
+    .nav-logo, .header-logo {
+      font-size: clamp(1.05rem, 6.6vw, 1.25rem);
+      letter-spacing: 1.5px;
+    }
+    .nav-actions, .header-actions {
+      width: min(300px, calc(100vw - 1.25rem));
+      right: 0;
+    }
+  }
+</style>
+
+</head>
+<body>
+
+<div class="ambient-top"></div>
+<div class="ambient-bot"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-brand">
+    <div class="header-logo">Iron Lady Women's Gym Centre & Beauty Parlour</div>
+    <div class="header-subtitle">Professional training environment</div>
+  </div>
+  <div class="header-actions">
+    <span class="header-badge"><i class="fa fa-calendar"></i> Since 2011</span>
+    <a href="https://www.maps.app.goo.gl/qGqH9eRJWxJ34eq1A" target="_blank" class="review-badge"><i class="fa fa-star"></i> 4.7 · 251 Reviews</a>
+    <a href="home.html" class="back-btn">
+      <i class="fa fa-arrow-left" style="font-size:0.75rem;"></i> Back to Home
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="gallery-hero reveal">
+  <div class="gallery-hero-tag">
+    <i class="fa fa-dumbbell" style="font-size:0.7rem;"></i>
+    Inside Iron Lady Women's Gym Centre & Beauty Parlour
+  </div>
+  <h1>OUR <span>EQUIPMENT</span><br>GALLERY</h1>
+  <p>Premium machines, organised training zones, and a clean professional setup designed for serious results. Explore the complete floor, from strength and cardio to studio training.</p>
+</div>
+
+<!-- FILTER TABS -->
+<div class="filter-bar reveal">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="strength">Strength</button>
+  <button class="filter-btn" data-filter="cardio">Cardio</button>
+  <button class="filter-btn" data-filter="studio">Studio</button>
+  <button class="filter-btn" data-filter="training">Training</button>
+  <button class="filter-btn" data-filter="video">Videos</button>
+</div>
+
+<!-- STATS -->
+<div class="stats-strip reveal">
+  <div class="stat-item">
+    <div class="stat-num">40+</div>
+    <div class="stat-lbl">Machines</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">3</div>
+    <div class="stat-lbl">Zones</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">100%</div>
+    <div class="stat-lbl">Women's Only</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">6AM</div>
+    <div class="stat-lbl">Opens</div>
+  </div>
+</div>
+
+<!-- ── SECTION: STRENGTH ── -->
+<div class="section-divider reveal">
+  <h2><span>💪</span> STRENGTH ZONE</h2>
+  <div class="divider-line"></div>
+</div>
+
+<div class="gallery-main">
+  <div class="masonry" id="galleryGrid">
+
+    <!-- Strength cards -->
+    <div class="media-card tall featured reveal" data-cat="strength"
+         data-title="Cable & Free Weight Zone" data-desc="Full range of dumbbells, barbells and cable machines for compound and isolation work.">
+      <span class="cat-badge">Strength</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&auto=format&fit=crop&q=80" alt="Weight room">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Cable & Free Weight Zone</h3>
+        <p>Full range of dumbbells, barbells and cable machines.</p>
+      </div>
+    </div>
+
+    <div class="media-card mid reveal" data-cat="strength"
+         data-title="Dumbbell Rack" data-desc="Premium dumbbell sets from 2 kg to 40 kg, perfectly organised for quick access.">
+      <span class="cat-badge">Strength</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&auto=format&fit=crop&q=80" alt="Dumbbell rack">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Dumbbell Rack</h3>
+        <p>2 kg to 40 kg, perfectly organised for quick access.</p>
+      </div>
+    </div>
+
+    <!-- Video – Strength -->
+    <div class="media-card mid reveal" data-cat="strength video"
+         data-title="Strength Training Session" data-desc="Watch a real training session with our expert coach guiding form and technique.">
+      <span class="cat-badge">Strength</span>
+      <span class="vid-badge"><i class="fa fa-play"></i> Video</span>
+      <video autoplay muted loop playsinline>
+        <source src="videos/str.mp4" type="video/mp4">
+      </video>
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Strength Training Session</h3>
+        <p>Expert-guided form and technique.</p>
+      </div>
+    </div>
+
+    <div class="media-card short reveal" data-cat="strength"
+         data-title="Bench Press Station" data-desc="Flat and incline bench press with full safety rack — perfect for chest and tricep development.">
+      <span class="cat-badge">Strength</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&auto=format&fit=crop&q=80" alt="Bench press">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Bench Press Station</h3>
+        <p>Flat and incline bench with full safety rack.</p>
+      </div>
+    </div>
+
+    <!-- Leg press -->
+    <div class="media-card mid reveal" data-cat="strength"
+         data-title="Leg Press Machine" data-desc="Heavy-duty leg press and extension machines for safe lower-body training.">
+      <span class="cat-badge">Legs</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?w=800&auto=format&fit=crop&q=80" alt="Leg press machine">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Leg Press Machine</h3>
+        <p>Safe lower-body training with expert guidance.</p>
+      </div>
+    </div>
+
+    <!-- Cardio -->
+    <div class="media-card tall reveal" data-cat="cardio"
+         data-title="Cardio Zone" data-desc="Modern treadmills, cross-trainers and bikes for warm-up, fat burn and stamina building.">
+      <span class="cat-badge">Cardio</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&auto=format&fit=crop&q=80" alt="Cardio machines">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Cardio Zone</h3>
+        <p>Treadmills, cross-trainers & bikes for endurance.</p>
+      </div>
+    </div>
+
+    <!-- Studio / Bar video -->
+    <div class="media-card mid reveal featured" data-cat="studio video"
+         data-title="Weight Bar Training" data-desc="Our daily weight bar and floor exercise sessions — a favourite for toning and flexibility.">
+      <span class="cat-badge">Studio</span>
+      <span class="vid-badge"><i class="fa fa-play"></i> Video</span>
+      <video autoplay muted loop playsinline>
+        <source src="videos/bar.mp4" type="video/mp4">
+      </video>
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Weight Bar Training</h3>
+        <p>Daily sessions for toning, flexibility and core.</p>
+      </div>
+    </div>
+
+    <div class="media-card mid reveal" data-cat="studio"
+         data-title="Aerobics & Crossfit Studio" data-desc="High-energy group classes with full-floor space. Aerobics, crossfit and HIIT every day.">
+      <span class="cat-badge">Studio</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&auto=format&fit=crop&q=80" alt="Aerobics studio">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Aerobics & Crossfit Studio</h3>
+        <p>High-energy group classes every day.</p>
+      </div>
+    </div>
+
+    <!-- Training video from main site -->
+    <div class="media-card tall reveal" data-cat="training video"
+         data-title="Live Training Session" data-desc="Our trainer in action — real members, real workouts, real results at Iron Lady Women's Gym Centre & Beauty Parlour.">
+      <span class="cat-badge">Training</span>
+      <span class="vid-badge"><i class="fa fa-play"></i> Live</span>
+      <video autoplay muted loop playsinline>
+        <source src="videos/train3.mp4" type="video/mp4">
+      </video>
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Live Training Session</h3>
+        <p>Real members, real workouts, real results.</p>
+      </div>
+    </div>
+
+    <div class="media-card short reveal" data-cat="training"
+         data-title="Personal Training" data-desc="One-on-one guidance for posture correction, safe form, and targeted fitness goals.">
+      <span class="cat-badge">Training</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1550345332-09e3ac987658?w=800&auto=format&fit=crop&q=80" alt="Personal training">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Personal Training</h3>
+        <p>One-on-one posture and form correction.</p>
+      </div>
+    </div>
+
+    <div class="media-card mid reveal" data-cat="studio"
+         data-title="Floor Exercise Zone" data-desc="Daily floor sessions targeting abs, glutes, back and flexibility — open to all members.">
+      <span class="cat-badge">Floor</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1574680178181-f3a8d28e0f9a?w=800&auto=format&fit=crop&q=80" alt="Floor exercise">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Floor Exercise Zone</h3>
+        <p>Abs, glutes, back and flexibility sessions.</p>
+      </div>
+    </div>
+
+    <div class="media-card short reveal" data-cat="cardio"
+         data-title="Warm-Up & Stretch Area" data-desc="Dedicated space for warm-up, cool-down, and stretching routines to prevent injury.">
+      <span class="cat-badge">Cardio</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&auto=format&fit=crop&q=80" alt="Stretch zone">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Warm-Up & Stretch Area</h3>
+        <p>Cool-down & stretch for injury prevention.</p>
+      </div>
+    </div>
+
+    <div class="media-card mid reveal" data-cat="strength"
+         data-title="Gym Interior — Overview" data-desc="A full view of the Iron Lady Women's Gym Centre & Beauty Parlour floor — women-only, spacious, and well-equipped.">
+      <span class="cat-badge">Interior</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=800&auto=format&fit=crop&q=80" onerror="this.src='https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&auto=format&fit=crop&q=80'" alt="Gym interior">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Gym Interior</h3>
+        <p>Women-only, spacious, and well-equipped.</p>
+      </div>
+    </div>
+
+    <div class="media-card mid reveal" data-cat="strength"
+         data-title="Equipment Zone" data-desc="Our full equipment lineup — carefully maintained and arranged for smooth workout flow.">
+      <span class="cat-badge">Equipment</span>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&auto=format&fit=crop&q=80" onerror="this.src='https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=800&auto=format&fit=crop&q=80'" alt="Equipment zone">
+      <div class="card-caption">
+        <span class="expand-icon"><i class="fa fa-expand"></i></span>
+        <h3>Equipment Zone</h3>
+        <p>Carefully maintained for smooth workout flow.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="bottom-cta reveal">
+  <h2>Come Train With Us</h2>
+  <p>Experience the equipment yourself — book a free trial session today.</p>
+  <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+    <a href="https://wa.me/919000000000?text=Hi%20Iron%20Lady!%20I%27m%20interested%20in%20joining." target="_blank" class="cta-wa">
+      <i class="fab fa-whatsapp" style="font-size:1.2rem;"></i>
+      Book Free Trial
+    </a>
+    <a href="tel:+919000000000" class="cta-secondary"><i class="fa fa-phone"></i> Call Now</a>
+    <a href="home.html" class="cta-secondary"><i class="fa fa-home"></i> Back to Home</a>
+    <a href="coach.html" class="cta-secondary"><i class="fa fa-user"></i> View Coach Profile</a>
+  </div>
+</div>
+
+
+
+<footer class="site-footer reveal">
+  <div class="footer-logo">Iron Lady Women's Gym Centre & Beauty Parlour</div>
+  <p>Professional strength, cardio and studio training in Cuddalore.</p>
+  <p>Demo Address, Cuddalore, Cuddalore – 607001 · +91 94444 24363</p>
+</footer>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <img class="lightbox-media" id="lbImg" src="" alt="" style="display:none;">
+    <video class="lightbox-media" id="lbVid" autoplay muted loop playsinline style="display:none;"></video>
+    <div class="lightbox-info">
+      <h2 id="lbTitle"></h2>
+      <p id="lbDesc"></p>
+    </div>
+  </div>
+  <button class="lightbox-close" id="lbClose"><i class="fa fa-times"></i></button>
+  <button class="lightbox-nav prev" id="lbPrev"><i class="fa fa-chevron-left"></i></button>
+  <button class="lightbox-nav next" id="lbNext"><i class="fa fa-chevron-right"></i></button>
+</div>
+
+<!-- Floating WhatsApp -->
+<a class="float-wa" href="https://wa.me/919000000000?text=Hi%20Iron%20Lady!%20I%27m%20interested%20in%20joining." target="_blank">
+  <i class="fab fa-whatsapp" style="font-size:1.1rem;"></i>
+  <span>WhatsApp</span>
+</a>
+
+<script>
+(function(){
+
+  /* ── Scroll reveal ── */
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); }});
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  /* ── Filter ── */
+  const cards = document.querySelectorAll('.media-card');
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelector('.filter-btn.active').classList.remove('active');
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      cards.forEach(card => {
+        const cats = card.dataset.cat || '';
+        const show = f === 'all' || cats.includes(f);
+        card.style.display = show ? 'block' : 'none';
+      });
+    });
+  });
+
+  /* ── Lightbox ── */
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbVid = document.getElementById('lbVid');
+  const lbTitle = document.getElementById('lbTitle');
+  const lbDesc = document.getElementById('lbDesc');
+
+  let current = 0;
+  let visibleCards = [];
+
+  function openLb(idx){
+    visibleCards = [...cards].filter(c => c.style.display !== 'none');
+    current = idx;
+    showItem(current);
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function showItem(idx){
+    const card = visibleCards[idx];
+    if(!card) return;
+    const vid = card.querySelector('video');
+    const img = card.querySelector('img');
+    lbTitle.textContent = card.dataset.title || '';
+    lbDesc.textContent = card.dataset.desc || '';
+    if(vid){
+      lbImg.style.display = 'none';
+      lbVid.style.display = 'block';
+      lbVid.src = vid.querySelector('source') ? vid.querySelector('source').src : '';
+      lbVid.play();
+    } else if(img){
+      lbVid.style.display = 'none';
+      lbImg.style.display = 'block';
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+    }
+  }
+
+  cards.forEach((card, i) => {
+    card.addEventListener('click', () => {
+      visibleCards = [...cards].filter(c => c.style.display !== 'none');
+      const visIdx = visibleCards.indexOf(card);
+      openLb(visIdx);
+    });
+  });
+
+  document.getElementById('lbClose').addEventListener('click', () => {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    lbVid.pause();
+  });
+  lb.addEventListener('click', e => {
+    if(e.target === lb){ lb.classList.remove('open'); document.body.style.overflow = ''; lbVid.pause(); }
+  });
+  document.getElementById('lbPrev').addEventListener('click', () => {
+    current = (current - 1 + visibleCards.length) % visibleCards.length;
+    showItem(current);
+  });
+  document.getElementById('lbNext').addEventListener('click', () => {
+    current = (current + 1) % visibleCards.length;
+    showItem(current);
+  });
+  document.addEventListener('keydown', e => {
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape'){ lb.classList.remove('open'); document.body.style.overflow = ''; lbVid.pause(); }
+    if(e.key === 'ArrowLeft'){ current = (current - 1 + visibleCards.length) % visibleCards.length; showItem(current); }
+    if(e.key === 'ArrowRight'){ current = (current + 1) % visibleCards.length; showItem(current); }
+  });
+
+})();
+</script>
+
+<script>
+(function () {
+  var THEMES = {
+    dark: {
+      label: 'Dark Pro', icon: 'fa-moon', grad1: '#E8183C', grad2: '#D4480A',
+      vars: {
+        '--hot':'#E8183C','--electric':'#D4480A','--lime':'#A8D500',
+        '--deep':'#0C0C0E','--surface':'#131318','--card':'#1C1C24','--card2':'#16161D',
+        '--muted':'#7A7A8C','--white':'#FFFFFF','--fg':'#FFFFFF',
+        '--fg2':'rgba(255,255,255,0.72)','--fg3':'rgba(255,255,255,0.42)',
+        '--border-col':'rgba(255,255,255,0.09)','--nav-bg':'rgba(10,10,14,0.92)',
+        '--overlay':'rgba(10,10,14,0.86)'
+      }
+    },
+    light: {
+      label: 'Light Pro', icon: 'fa-sun', grad1: '#C0102A', grad2: '#A83000',
+      vars: {
+        '--hot':'#C0102A','--electric':'#A83000','--lime':'#567A00',
+        '--deep':'#F5F5F8','--surface':'#ECECF2','--card':'#FFFFFF','--card2':'#F2F2F7',
+        '--muted':'#4F4F63','--white':'#111111','--fg':'#111111',
+        '--fg2':'rgba(17,17,17,0.74)','--fg3':'rgba(17,17,17,0.46)',
+        '--border-col':'rgba(0,0,0,0.10)','--nav-bg':'rgba(255,255,255,0.92)',
+        '--overlay':'rgba(255,255,255,0.86)'
+      }
+    },
+    midnight: {
+      label: 'Midnight', icon: 'fa-star', grad1: '#8B5CF6', grad2: '#4F46E5',
+      vars: {
+        '--hot':'#8B5CF6','--electric':'#4F46E5','--lime':'#10B981',
+        '--deep':'#08081A','--surface':'#11112C','--card':'#17173B','--card2':'#12122F',
+        '--muted':'#9A99C0','--white':'#F2F1FF','--fg':'#F2F1FF',
+        '--fg2':'rgba(242,241,255,0.74)','--fg3':'rgba(242,241,255,0.44)',
+        '--border-col':'rgba(139,92,246,0.17)','--nav-bg':'rgba(8,8,26,0.93)',
+        '--overlay':'rgba(8,8,26,0.88)'
+      }
+    },
+    forest: {
+      label: 'Forest', icon: 'fa-leaf', grad1: '#10B981', grad2: '#0D9488',
+      vars: {
+        '--hot':'#10B981','--electric':'#0D9488','--lime':'#84CC16',
+        '--deep':'#07170F','--surface':'#0C2217','--card':'#123021','--card2':'#0E251A',
+        '--muted':'#82A892','--white':'#EEFFF4','--fg':'#EEFFF4',
+        '--fg2':'rgba(238,255,244,0.74)','--fg3':'rgba(238,255,244,0.42)',
+        '--border-col':'rgba(16,185,129,0.16)','--nav-bg':'rgba(7,23,15,0.93)',
+        '--overlay':'rgba(7,23,15,0.88)'
+      }
+    }
+  };
+
+  var ORDER = ['dark','light','midnight','forest'];
+  var current = localStorage.getItem('ethis-theme') || 'light';
+
+  function applyTheme(name) {
+    var theme = THEMES[name] || THEMES.dark;
+    var root = document.documentElement;
+    Object.keys(theme.vars).forEach(function (key) {
+      root.style.setProperty(key, theme.vars[key]);
+    });
+    root.style.setProperty('--border', theme.vars['--border-col']);
+    root.setAttribute('data-theme', name);
+    current = name;
+    localStorage.setItem('ethis-theme', name);
+    updatePanel();
+  }
+
+  function injectCSS() {
+    if (document.getElementById('page-theme-overrides')) return;
+    var style = document.createElement('style');
+    style.id = 'page-theme-overrides';
+    style.textContent = `
+      html, body { background: var(--deep) !important; color: var(--fg) !important; }
+      body, p, .section-sub, .hero-bio, .gallery-hero p, .card-caption p, .lightbox-info p, footer p, .stat-lbl, .h-stat-lbl {
+        color: var(--fg2) !important;
+      }
+      nav, header {
+        background: var(--nav-bg) !important;
+        border-bottom-color: var(--border-col) !important;
+      }
+      .nav-logo, .header-logo, .footer-logo {
+        background: linear-gradient(90deg, var(--hot), var(--electric)) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+      }
+      .back-btn, .call-btn, .hero-call-btn, .cta-secondary, .filter-btn, #themeCycleBtn {
+        background: rgba(255,255,255,0.04) !important;
+        color: var(--fg) !important;
+        border-color: var(--border-col) !important;
+      }
+      .back-btn:hover, .call-btn:hover, .hero-call-btn:hover, .cta-secondary:hover, .filter-btn:hover, #themeCycleBtn:hover {
+        border-color: var(--hot) !important;
+        color: var(--fg) !important;
+      }
+      .filter-btn.active, .btn-wa, .insta-btn, .cta-wa {
+        background: linear-gradient(135deg, var(--hot), var(--electric)) !important;
+        color: #fff !important;
+        border-color: transparent !important;
+      }
+      .hero-tag, .gallery-hero-tag, .section-tag {
+        color: var(--hot) !important;
+        border-color: rgba(255,255,255,0.18) !important;
+      }
+      .skill-card, .champ-card, .cert-item, .pose-item, .media-card, .stats-strip, .bottom-cta, .float-badge, .lightbox-media, .site-footer {
+        background: var(--card) !important;
+        border-color: var(--border-col) !important;
+      }
+      .champ-card.featured, .media-card.featured, .bottom-cta, .cert-item:hover, .pose-item:hover, .media-card:hover {
+        box-shadow: 0 20px 60px rgba(0,0,0,0.22) !important;
+      }
+      .section-title, .gallery-hero h1, .hero-name, .bottom-cta h2, .cta-inner h2, h1, h2, h3 {
+        color: var(--fg) !important;
+      }
+      .card-caption, .pose-overlay, .cert-num, .hs-caption {
+        background: linear-gradient(to top, var(--overlay) 0%, rgba(0,0,0,0) 100%) !important;
+      }
+      .cat-badge, .nav-chip, .hero-chip, .header-badge, .review-badge {
+        border-color: var(--border-col) !important;
+        color: var(--fg) !important;
+        background: rgba(255,255,255,0.05) !important;
+      }
+      .lightbox, .lb-close, .lb-nav, .lightbox-close, .lightbox-nav {
+        border-color: var(--border-col) !important;
+      }
+      #themePanel {
+        background: var(--card) !important;
+        border-color: var(--border-col) !important;
+      }
+      .tp-card {
+        background: var(--card2) !important;
+        border-color: var(--border-col) !important;
+      }
+      .tp-card.active {
+        border-color: var(--hot) !important;
+        box-shadow: 0 0 0 1px var(--hot) inset !important;
+      }
+      .tp-name { color: var(--fg) !important; }
+      .tp-desc { color: var(--fg3) !important; }
+      .header-subtitle { color: var(--fg3) !important; }
+    `;
+    document.head.appendChild(style);
+  }
+
+  function buildUI() {
+    var bar = document.querySelector('nav') || document.querySelector('header');
+    if (!bar || document.getElementById('themeCycleBtn')) return;
+
+    var target = bar.querySelector('.nav-actions, .header-actions') || bar;
+    var wrap = document.createElement('div');
+    wrap.id = 'themeWrap';
+    wrap.style.cssText = 'position:relative;display:inline-flex;align-items:center;flex-shrink:0;';
+
+    var btn = document.createElement('button');
+    btn.id = 'themeCycleBtn';
+    btn.type = 'button';
+    btn.setAttribute('aria-label', 'Switch theme');
+    btn.style.cssText = [
+      'display:inline-flex;align-items:center;gap:0.55rem;',
+      'padding:0.55rem 0.95rem;border-radius:10px;cursor:pointer;',
+      'font-size:0.76rem;font-weight:700;letter-spacing:0.4px;',
+      'border:1px solid;font-family:inherit;white-space:nowrap;'
+    ].join('');
+
+    var panel = document.createElement('div');
+    panel.id = 'themePanel';
+    panel.style.cssText = [
+      'position:absolute;top:calc(100% + 10px);right:0;z-index:9999;',
+      'display:grid;grid-template-columns:1fr 1fr;gap:0.6rem;',
+      'min-width:260px;padding:1rem;border:1px solid;border-radius:16px;',
+      'opacity:0;transform:translateY(-8px) scale(0.98);pointer-events:none;',
+      'transition:opacity 0.2s ease,transform 0.2s ease;',
+      'box-shadow:0 20px 60px rgba(0,0,0,0.35);'
+    ].join('');
+
+    var title = document.createElement('div');
+    title.textContent = 'Choose Theme';
+    title.style.cssText = 'grid-column:1/-1;font-size:0.66rem;letter-spacing:2px;text-transform:uppercase;opacity:0.55;font-weight:800;';
+    panel.appendChild(title);
+
+    ORDER.forEach(function (name) {
+      var theme = THEMES[name];
+      var card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'tp-card';
+      card.dataset.theme = name;
+      card.style.cssText = [
+        'display:flex;flex-direction:column;gap:0.35rem;text-align:left;',
+        'padding:0.8rem;border-radius:12px;border:1.5px solid;cursor:pointer;font-family:inherit;'
+      ].join('');
+
+      var swatch = document.createElement('div');
+      swatch.style.cssText = 'display:flex;align-items:center;gap:0.45rem;';
+      var barSwatch = document.createElement('div');
+      barSwatch.style.cssText = 'width:34px;height:14px;border-radius:999px;background:linear-gradient(135deg,' + theme.grad1 + ',' + theme.grad2 + ');';
+      var icon = document.createElement('i');
+      icon.className = 'fas ' + theme.icon;
+      icon.style.cssText = 'font-size:0.75rem;color:' + theme.grad1 + ';';
+      swatch.appendChild(barSwatch);
+      swatch.appendChild(icon);
+
+      var nameEl = document.createElement('div');
+      nameEl.className = 'tp-name';
+      nameEl.style.cssText = 'font-size:0.82rem;font-weight:800;';
+      nameEl.textContent = theme.label;
+
+      var descEl = document.createElement('div');
+      descEl.className = 'tp-desc';
+      descEl.style.cssText = 'font-size:0.66rem;line-height:1.45;';
+      descEl.textContent = name === 'dark' ? 'Classic premium contrast'
+        : name === 'light' ? 'Clean bright appearance'
+        : name === 'midnight' ? 'Elegant purple ambience'
+        : 'Fresh green energy';
+
+      card.appendChild(swatch);
+      card.appendChild(nameEl);
+      card.appendChild(descEl);
+      card.addEventListener('click', function (e) {
+        e.stopPropagation();
+        applyTheme(name);
+        closePanel();
+      });
+      panel.appendChild(card);
+    });
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (panel.style.opacity === '1') closePanel(); else openPanel();
+    });
+
+    function openPanel() {
+      panel.style.opacity = '1';
+      panel.style.transform = 'translateY(0) scale(1)';
+      panel.style.pointerEvents = 'auto';
+    }
+    function closePanel() {
+      panel.style.opacity = '0';
+      panel.style.transform = 'translateY(-8px) scale(0.98)';
+      panel.style.pointerEvents = 'none';
+    }
+
+    document.addEventListener('click', closePanel);
+    panel.addEventListener('click', function (e) { e.stopPropagation(); });
+
+    wrap.appendChild(btn);
+    wrap.appendChild(panel);
+
+    var backBtn = target.querySelector('.back-btn');
+    if (backBtn) target.insertBefore(wrap, backBtn);
+    else target.prepend(wrap);
+  }
+
+  function updatePanel() {
+    var btn = document.getElementById('themeCycleBtn');
+    var theme = THEMES[current] || THEMES.dark;
+    if (btn) {
+      btn.innerHTML = '<i class="fas ' + theme.icon + '" style="color:' + theme.grad1 + ';"></i><span>' + theme.label + '</span>';
+    }
+    document.querySelectorAll('.tp-card').forEach(function (card) {
+      card.classList.toggle('active', card.dataset.theme === current);
+    });
+  }
+
+  injectCSS();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () {
+      buildUI();
+      applyTheme(current);
+    });
+  } else {
+    buildUI();
+    applyTheme(current);
+  }
+})();
+</script>
+
+<script>
+(function () {
+  function setupPopupMenu(barSelector, actionsSelector) {
+    var bar = document.querySelector(barSelector);
+    if (!bar) return;
+    var actions = bar.querySelector(actionsSelector);
+    if (!actions || bar.querySelector('.mobile-pop-btn')) return;
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'mobile-pop-btn';
+    btn.setAttribute('aria-label', 'Open quick menu');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<i class="fas fa-ellipsis-v"></i>';
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = bar.classList.toggle('mobile-menu-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    actions.addEventListener('click', function (e) {
+      e.stopPropagation();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (window.innerWidth > 900) return;
+      if (!bar.contains(e.target)) {
+        bar.classList.remove('mobile-menu-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 900) {
+        bar.classList.remove('mobile-menu-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    bar.insertBefore(btn, actions);
+  }
+
+  function initPopupMenus() {
+    setupPopupMenu('nav', '.nav-actions');
+    setupPopupMenu('header', '.header-actions');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPopupMenus);
+  } else {
+    initPopupMenus();
+  }
+})();
+</script>
+
+</body>
+</html>
